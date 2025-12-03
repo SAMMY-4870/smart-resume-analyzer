@@ -1,0 +1,17 @@
+autocad
+solidworks
+ansys
+catia
+creo
+cad
+cam
+manufacturing
+mechanics
+thermodynamics
+fluid mechanics
+hvac
+machine design
+strength of materials
+production planning
+fea
+cfd

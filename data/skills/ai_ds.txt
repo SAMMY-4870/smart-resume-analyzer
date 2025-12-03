@@ -1,0 +1,21 @@
+python
+machine learning
+deep learning
+nlp
+natural language processing
+sql
+pandas
+numpy
+pytorch
+tensorflow
+scikit-learn
+data analysis
+statistics
+power bi
+tableau
+computer vision
+cnn
+rnn
+lstm
+transformer
+mlops

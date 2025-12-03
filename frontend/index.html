@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Smart Resume Analyzer</h1>
+    <p class="subtitle">Upload your resume PDF + paste job description and get ATS-style score, missing skills and AI feedback.</p>
+
+    <label class="label">Resume (PDF)</label>
+    <input type="file" id="resume" accept="application/pdf" />
+
+    <label class="label">Job Description</label>
+    <textarea id="jd" placeholder="Paste job description here..."></textarea>
+
+    <button id="analyzeBtn">Analyze Resume</button>
+
+    <div id="status"></div>
+
+    <div id="result" class="card" style="display:none;">
+      <h2>Result</h2>
+      <p><b>Score:</b> <span id="score"></span>%</p>
+      <p><b>Common Skills:</b> <span id="common"></span></p>
+      <p><b>Missing Skills:</b> <span id="missing"></span></p>
+      <h3>🤖 AI Feedback</h3>
+      <pre id="feedback"></pre>
+
+      <a id="downloadLink" href="#" download style="display:none;" class="download-btn">
+        ⬇ Download PDF Report
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

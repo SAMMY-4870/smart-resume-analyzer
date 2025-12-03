@@ -1,0 +1,16 @@
+pypdf
+sentence-transformers
+scikit-learn
+spacy
+streamlit
+transformers
+torch
+reportlab
+pdf2image
+Pillow
+pdfminer.six
+nltk
+regex
+joblib
+typing-extensions
+spacy-transformers

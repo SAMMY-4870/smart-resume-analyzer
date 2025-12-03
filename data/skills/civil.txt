@@ -1,0 +1,15 @@
+autocad
+staad pro
+etabs
+revit
+construction planning
+quantity surveying
+estimation
+concrete technology
+geotechnical engineering
+structural analysis
+surveying
+transportation engineering
+soil mechanics
+building design
+project management
